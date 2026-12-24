@@ -1,0 +1,7 @@
+n_qubits,dj_classical_queries,dj_quantum_queries,dj_query_reduction,dj_speedup_factor,bv_classical_queries,bv_quantum_queries,bv_query_reduction,bv_speedup_factor,dj_classical_notation,dj_quantum_notation,bv_classical_notation,bv_quantum_notation,empirical_dj_classical_queries,empirical_dj_quantum_queries,dj_quantum_classified,empirical_bv_classical_queries,empirical_bv_quantum_queries,bv_quantum_exact_match,simulation_shots,dj_classical_wall_ms,dj_quantum_sim_wall_ms,bv_classical_wall_ms,bv_quantum_sim_wall_ms
+2,3,1,2,3.0,2,1,1,2.0,O(2^(n-1)),O(1),O(n),O(1),3,1,Balanced,2,1,True,1024,0.023,58.159,0.017,4.368
+4,9,1,8,9.0,4,1,3,4.0,O(2^(n-1)),O(1),O(n),O(1),9,1,Balanced,4,1,True,1024,0.022,4.314,0.02,5.51
+6,33,1,32,33.0,6,1,5,6.0,O(2^(n-1)),O(1),O(n),O(1),33,1,Balanced,6,1,True,1024,0.047,5.317,0.026,5.178
+8,129,1,128,129.0,8,1,7,8.0,O(2^(n-1)),O(1),O(n),O(1),129,1,Balanced,8,1,True,1024,0.149,6.541,0.032,5.673
+10,513,1,512,513.0,10,1,9,10.0,O(2^(n-1)),O(1),O(n),O(1),513,1,Balanced,10,1,True,1024,0.707,8.958,0.041,8.571
+12,2049,1,2048,2049.0,12,1,11,12.0,O(2^(n-1)),O(1),O(n),O(1),2049,1,Balanced,12,1,True,1024,3.074,21.253,0.054,20.643
